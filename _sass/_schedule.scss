@@ -84,7 +84,7 @@ $sched-wide: 1160px;
   &:hover { border-color: $link-color; }
 }
 .is-filtering .sched-next { display: none; }
-.sched-day-title { font-size: 22px; margin-bottom: $spacing-unit / 2; }
+.sched-day-title { font-size: 22px; margin-bottom: $spacing-unit * 0.5; }
 .sched-tabs ~ .sched-day .sched-day-title { display: none; }
 
 // ---- Time slots ----------------------------------------------------------

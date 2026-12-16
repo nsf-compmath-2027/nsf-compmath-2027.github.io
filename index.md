@@ -37,6 +37,8 @@ This website was developed with the assistance of [Claude Code](https://www.anth
 
 This site is built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://pages.github.com/). It is adapted from [workshop-template](https://github.com/evanwill/workshop-template) by Evan Will, which is based on the [Minima](https://github.com/jekyll/minima) theme.
 
+The website icon was downloaded from <a href="https://www.flaticon.com/free-icons/computing" title="computing icons">Computing icons created by juicy_fish - Flaticon</a>.
+
 </div>
 
 <!-- > built using [Jekyll](https://jekyllrb.com/) and [GitHub Pages](https://pages.github.com/)

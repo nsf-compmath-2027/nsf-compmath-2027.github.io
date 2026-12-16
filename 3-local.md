@@ -3,7 +3,9 @@ title: Local Information
 nav: true
 ---
 
-{% include map.html src="https://www.google.com/maps/d/embed?mid=1ZSWfkYeWg6BOm7cvVM1iL4AKejoUGIk" title="Map of the meeting venue and nearby locations" %}
+# Coming Soon
+
+<!-- {% include map.html src="https://www.google.com/maps/d/embed?mid=1ZSWfkYeWg6BOm7cvVM1iL4AKejoUGIk" title="Map of the meeting venue and nearby locations" %}
 
 # Venue
 
@@ -12,4 +14,4 @@ nav: true
 # Attractions
 
 * [Minneapolis Sculpture Garden](https://www.walkerart.org/minneapolis-sculpture-garden/)
-* [Minnehaha Falls](https://www.exploreminnesota.com/profile/minnehaha-falls-minnehaha-park/1839)
+* [Minnehaha Falls](https://www.exploreminnesota.com/profile/minnehaha-falls-minnehaha-park/1839) -->
